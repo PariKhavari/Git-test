@@ -1,0 +1,10 @@
+die erste git zum starten // for initiolasing repository // 
+git config user.email "email"
+git config user.name "your name"
+git add <file>
+git commit -m "notes.txt chnged"
+
+
+
+
+
